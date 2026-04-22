@@ -1,0 +1,8 @@
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.exe
+.DS_Store
+

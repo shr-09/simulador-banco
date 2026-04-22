@@ -1,0 +1,60 @@
+{
+    "clientes": [
+        {
+            "direccion": "calle 1",
+            "id": 1,
+            "nombre": "santiago"
+        },
+        {
+            "direccion": "calle 2",
+            "id": 2,
+            "nombre": "maria"
+        },
+        {
+            "direccion": "calle 4",
+            "id": 3,
+            "nombre": "daniela"
+        },
+        {
+            "direccion": "buga",
+            "id": 4,
+            "nombre": "martin"
+        },
+        {
+            "direccion": "calle 5",
+            "id": 5,
+            "nombre": "juan"
+        }
+    ],
+    "cuentas": [
+        {
+            "idCliente": 1,
+            "numeroUnico": 100,
+            "saldo": 399300,
+            "tasaInteres": 10,
+            "tipo": "Ahorro"
+        },
+        {
+            "idCliente": 3,
+            "numeroUnico": 101,
+            "saldo": 732050,
+            "tasaInteres": 10,
+            "tipo": "Ahorro"
+        },
+        {
+            "idCliente": 4,
+            "limteSobregiro": 1000,
+            "numeroUnico": 102,
+            "saldo": 1000,
+            "tipo": "Corriente"
+        },
+        {
+            "idCliente": 5,
+            "limteSobregiro": 5000,
+            "numeroUnico": 103,
+            "saldo": 7000,
+            "tipo": "Corriente"
+        }
+    ],
+    "nombreBanco": "../BancoJaveriano.json"
+}
